@@ -1,0 +1,1 @@
+-- No edge function required. Contact form will be handled client-side or via Vercel Function (not Supabase).
