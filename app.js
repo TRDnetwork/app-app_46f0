@@ -1,0 +1,1 @@
+// This project uses React + Vite — logic is in TypeScript components
